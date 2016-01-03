@@ -3,7 +3,7 @@ En este wiki llevamos información de administración técnica y contacto para c
 Los servicios que tenemos al aire son:
 
  * [Listas de correo](ServiceMailList)
- * [Gestor de Tareas](http://tareas.openstreetmap.co)
+ * [Gestor de Tareas](ServiceTaskingManager)
  * [Dominio](ServiceDomain)
  * [Blog](ServiceBlog)
  * [Página de Facebook](ServiceFacebook)
