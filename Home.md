@@ -3,6 +3,7 @@ En este wiki llevamos información de administración técnica y contacto para c
 Los servicios que tenemos al aire son:
 
  * [Listas de correo](ServiceMailList)
+ * [Gestor de Tareas](http://tareas.openstreetmap.co)
  * [Dominio](ServiceDomain)
  * [Blog](ServiceBlog)
  * [Página de Facebook](ServiceFacebook)
@@ -10,3 +11,7 @@ Los servicios que tenemos al aire son:
  * [Correo electrónico](ServiceEmail)
  * [Beta](ServiceBeta)
  * [Mapas para embeber] (ServiceUmap)
+
+En plan de implementar:
+
+* Un servicio para publicar imágenes georeferenciadas para calcar, tal como un TMS u OpenAerialMap.
