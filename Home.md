@@ -7,7 +7,7 @@ Los servicios que tenemos al aire son:
  * [Mapas para embeber - UMap](ServiceUmap)
  * [Dominio](ServiceDomain)
  * [Blog](ServiceBlog)
- *[Plataforma de la Unidad de Mapeo Humanitario #UMH](https://umh.openstreetmap.co)
+ * [Plataforma de la Unidad de Mapeo Humanitario #UMH](https://umh.openstreetmap.co)
  * [Página de Facebook](ServiceFacebook)
  * [Twitter](https://twitter.com/openstreetmapco)
  * [Telegram](ServiceTelegram)
