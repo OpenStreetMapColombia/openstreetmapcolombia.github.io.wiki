@@ -1,0 +1,1 @@
+Supergrupo de la comunidad OSM Colombia en Telegram [https://telegram.me/osmco](https://telegram.me/osmco)
