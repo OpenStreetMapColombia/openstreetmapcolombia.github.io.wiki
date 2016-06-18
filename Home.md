@@ -9,6 +9,7 @@ Los servicios que tenemos al aire son:
  * [Blog](ServiceBlog)
  * [Página de Facebook](ServiceFacebook)
  * [Twitter](ServiceTwitter)
+ * [Telegram](ServiceTelegram)
  * [Correo electrónico](ServiceEmail)
  * [Beta](ServiceBeta)
 
